@@ -24,12 +24,9 @@ backend/chroma_db/
 # ============================================================
 # Environment & Secrets (NEVER commit)
 # ============================================================
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
-.env.production
 *.pem
 *.key
 
@@ -58,7 +55,6 @@ Desktop.ini
 # ============================================================
 # IDE / Editor
 # ============================================================
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -98,4 +94,7 @@ UX_SPECIFICATION.md
 Assignment_10_GraphRAG_Knowledge_Graph_AI.md
 BACKEND_TESTING_REPORT.md
 .vercel
-.env*
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
